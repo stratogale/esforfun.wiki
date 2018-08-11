@@ -1,0 +1,1 @@
+A breve posteró le idee base del progetto (qui) e i primo frammenti di codice (nel code repository) per tutti coloro volessero partecipare.
